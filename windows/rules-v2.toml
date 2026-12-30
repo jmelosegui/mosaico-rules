@@ -64,6 +64,16 @@ action = "ignore"
 match_path = "photocraft.exe"
 action = "tile"
 
+# -- 3D printing --
+
+# Creality Print draws its own title bar, so the window has no caption and
+# is skipped unless a rule opts it in. Matched by title as well, so only
+# the main window is tiled and not its other windows without a caption.
+[[rule]]
+match_path = "CrealityPrint.exe"
+match_title = "CrealityPrint"
+action = "tile"
+
 # -- Installers --
 #
 # Setup wizards have a fixed size and are only open for a moment, so they
